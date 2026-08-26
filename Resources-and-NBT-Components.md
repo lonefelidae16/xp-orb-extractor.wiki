@@ -25,9 +25,9 @@ All files are available under [resources/assets](https://github.com/lonefelidae1
 
 * Bottle o’ enchanting
   - `minecraft:custom_data`
-    - `orb_amount`: [Int Value]
+    - `xp_amount`: [Int Value]
 
 Give command:
 ```
-/give @s minecraft:experience_bottle[minecraft:custom_data={orb_amount:20}]
+/give @s minecraft:experience_bottle[minecraft:custom_data={xp_amount:20}]
 ```
